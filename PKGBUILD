@@ -1,6 +1,6 @@
 # Maintainer: rNoz <8237539+rNoz@users.noreply.github.com>
 pkgname=tokensave-bin
-pkgver=7.17.3
+pkgver=7.18.1
 pkgrel=1
 pkgdesc='Semantic code intelligence for AI coding agents'
 arch=('x86_64' 'aarch64')
@@ -14,13 +14,13 @@ source_x86_64=(
   "https://github.com/aovestdipaperino/tokensave/releases/download/v$pkgver/tokensave-v$pkgver-x86_64-linux.tar.gz"
 )
 sha256sums_x86_64=(
-  'd9e06f78e29c4270b58d568c792390df6e9c7e4abd5d6f8f5cb43f56e8824ef5'
+  'fe1a9a8ac8bf5b128dea3bc9da1127e6a8525f330f67d0fd149cd144fe1d5bdb'
 )
 source_aarch64=(
   "https://github.com/aovestdipaperino/tokensave/releases/download/v$pkgver/tokensave-v$pkgver-aarch64-linux.tar.gz"
 )
 sha256sums_aarch64=(
-  '0dfa440f92482967d8a719f036b2873effb981cfc9bc1f6ee087713a82d7c8e4'
+  '0578fe79c92177303feab2bf022cf62eda93165fda95ac39ee69ebfc6b33865b'
 )
 source=(
   "tokensave-license-$pkgver::https://raw.githubusercontent.com/aovestdipaperino/tokensave/v$pkgver/LICENSE"
